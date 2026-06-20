@@ -1,0 +1,6 @@
+{
+  "name": "Sales & Invoicing",
+  "description": "Generate and print professional business invoices, manage products with cost & selling prices, calculate automatic daily profits, track customer debts, and log sale locations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
